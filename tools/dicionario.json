@@ -1,0 +1,174 @@
+{
+  "fields": {
+    "endereco": {
+      "label": "Endereço completo",
+      "description": "Endereço em que o imóvel está localizado."
+    },
+    "bairro": {
+      "label": "Bairro",
+      "description": "Bairro em que o imóvel está localizado."
+    },
+    "anodeconstrucaounidade": {
+      "label": "Ano de construção da unidade",
+      "description": "Ano em que a construção do imóvel foi finalizada."
+    },
+    "areaterrenototal": {
+      "label": "Área total do terreno (m²)",
+      "description": "Área de terreno do lote."
+    },
+    "areaconstruidaadquirida": {
+      "label": "Área construída adquirida (m²)",
+      "description": "Resultado da aplicação do percentual adquirido à área de construção da unidade."
+    },
+    "areaadquiridaunidadessomadas": {
+      "label": "Área adquirida — unidades somadas (m²)",
+      "description": "Soma das unidades quando há vários tipos construtivos em blocos distintos ou economias diferentes."
+    },
+    "padraoacabamentounidade": {
+      "label": "Padrão de acabamento da unidade",
+      "description": "Código do padrão de acabamento conforme a pontuação das características construtivas. O dicionário fornecido não apresenta a legenda dos códigos; eles são preservados."
+    },
+    "fracaoidealadquirida": {
+      "label": "Fração ideal adquirida",
+      "description": "Incidência do percentual de aquisição sobre a fração ideal original."
+    },
+    "tipoconstrutivopreponderante": {
+      "label": "Tipo do imóvel — construtivo preponderante",
+      "description": "Tipo construtivo com a maior área. Os nomes seguem a legenda do dicionário oficial."
+    },
+    "descricaotipoocupacaounidade": {
+      "label": "Tipo de ocupação da unidade",
+      "description": "Indica ocupação residencial, não residencial ou territorial."
+    },
+    "valordeclarado": {
+      "label": "Valor de aquisição declarado (R$)",
+      "description": "Valor de aquisição informado pelo contribuinte."
+    },
+    "valorbasecalculo": {
+      "label": "Valor base de cálculo (R$)",
+      "description": "Valor venal dos bens ou direitos transmitidos ou cedidos em condições normais de mercado; não substitui o valor declarado."
+    },
+    "zonauso": {
+      "label": "Zoneamento urbano na transação",
+      "description": "Código do zoneamento atribuído pela legislação vigente na época da transação. O dicionário fornecido não apresenta a legenda das zonas."
+    },
+    "dataquitacao": {
+      "label": "Data de quitação do ITBI",
+      "description": "Data em que o ITBI foi quitado; pode ser diferente da data da venda."
+    },
+    "id": {
+      "label": "Identificador do registro na fonte",
+      "description": "Identificador técnico do registro na API da prefeitura."
+    }
+  },
+  "types": {
+    "AC": {
+      "name": "Apartamento comercial",
+      "description": "Imóvel com uso diferente de habitação em construção originalmente residencial, inclusive apart-hotel."
+    },
+    "AP": {
+      "name": "Apartamento",
+      "description": "Habitação multifamiliar em edificação vertical, com áreas comuns e acesso ao logradouro por via comum."
+    },
+    "BA": {
+      "name": "Barracão",
+      "description": "Construção destinada à habitação com área igual ou inferior a 60 m² por unidade; pode ter mais de um pavimento."
+    },
+    "BC": {
+      "name": "Barracão comercial",
+      "description": "Construção com uso diferente de habitação e área igual ou inferior a 60 m² por unidade; pode ter mais de um pavimento."
+    },
+    "CA": {
+      "name": "Casa",
+      "description": "Construção residencial com mais de 60 m² ou que não se enquadre nos demais tipos residenciais. Inclui casas geminadas, ainda que registradas como apartamento."
+    },
+    "CC": {
+      "name": "Casa comercial",
+      "description": "Construção com uso diferente de habitação e área superior a 60 m²."
+    },
+    "GP": {
+      "name": "Galpão",
+      "description": "Construção de um pavimento para fins industriais, depósitos, oficinas ou outros serviços, com as características construtivas indicadas no dicionário oficial."
+    },
+    "LJ": {
+      "name": "Loja",
+      "description": "Imóvel não residencial de rua ou centro comercial; a categoria também inclui atividades como hotéis, escolas, hospitais, templos e outros usos previstos no dicionário."
+    },
+    "LV": {
+      "name": "Lote vago",
+      "description": "Terreno sem construção ou edificação."
+    },
+    "SL": {
+      "name": "Sala",
+      "description": "Unidade não residencial para prestação de serviços em conjunto vertical, com áreas e entradas comuns e sem acesso direto ao nível do logradouro."
+    },
+    "VC": {
+      "name": "Vaga de garagem comercial",
+      "description": "Espaço para veículos que constitui unidade autônoma de uso não residencial ou em edifício-garagem."
+    },
+    "VR": {
+      "name": "Vaga de garagem residencial",
+      "description": "Espaço para veículos que constitui unidade autônoma de uso residencial."
+    },
+    "VV": {
+      "name": "Vaga de garagem de uso misto",
+      "description": "Código histórico para vagas com uso comercial e residencial. Não é mais utilizado, mas pode aparecer em transações de imóveis antigos."
+    }
+  },
+  "groups": {
+    "residencial": {
+      "label": "Residencial",
+      "codes": [
+        "AP",
+        "BA"
+      ],
+      "description": "Apartamentos e barracões residenciais. Casas ficam no grupo Casas."
+    },
+    "casas": {
+      "label": "Casas",
+      "codes": [
+        "CA"
+      ],
+      "description": "Casas residenciais, inclusive geminadas."
+    },
+    "salas": {
+      "label": "Salas",
+      "codes": [
+        "SL"
+      ],
+      "description": "Salas de prestação de serviços."
+    },
+    "comercio": {
+      "label": "Lojas e comércio",
+      "codes": [
+        "AC",
+        "BC",
+        "CC",
+        "LJ",
+        "GP"
+      ],
+      "description": "Lojas, apartamentos/casas/barracões comerciais e galpões."
+    },
+    "lotes": {
+      "label": "Lotes vagos",
+      "codes": [
+        "LV"
+      ],
+      "description": "Terrenos sem edificação."
+    },
+    "garagens": {
+      "label": "Vagas de garagem",
+      "codes": [
+        "VC",
+        "VR",
+        "VV"
+      ],
+      "description": "Vagas comerciais, residenciais ou de uso misto."
+    },
+    "outros": {
+      "label": "Outros",
+      "codes": [],
+      "description": "Registros cujo tipo não está nas categorias anteriores."
+    }
+  }
+}
