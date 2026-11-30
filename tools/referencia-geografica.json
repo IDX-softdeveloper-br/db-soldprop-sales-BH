@@ -1,0 +1,24 @@
+{
+  "reference": "Pontos de endereço PBH, pacote preservado AddressForAll / Digital-Guard pk0008.01",
+  "source_url": "https://github.com/digital-guard/preserv-BR/blob/main/data/MG/BeloHorizonte/_pk0008.01/make_conf.yaml",
+  "license": "CC0-1.0 conforme metadados do pacote preservado",
+  "source_sha256": "1ce29a555565be5f540ab0c6f93ac55797c368293e0a6bfb479a645a5a23f542",
+  "source_addresses": 735894,
+  "matched_buildings": 88305,
+  "matched_transactions": 491515,
+  "ambiguous_buildings_rejected": 774,
+  "coordinate_keys": 342818,
+  "transaction_total": 514819,
+  "regional_counts_reference": {
+    "CENTRO-SUL": 133084,
+    "NORDESTE": 42341,
+    "BARREIRO": 24239,
+    "LESTE": 32295,
+    "PAMPULHA": 78337,
+    "OESTE": 90956,
+    "NORTE": 22757,
+    "NOROESTE": 37277,
+    "VENDA NOVA": 30229
+  },
+  "note": "Correspondência exata de tipo/nome do logradouro, número/letra e bairro; referência de endereços preservada, não comprova configuração ou localização histórica da unidade. Divisão regional do pacote preservado; não representa automaticamente a malha atual."
+}

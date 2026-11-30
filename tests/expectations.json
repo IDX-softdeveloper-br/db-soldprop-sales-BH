@@ -1,0 +1,223 @@
+[
+  {
+    "query": {
+      "period": "all",
+      "type": "all",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 514819,
+      "total": 179507044700.96,
+      "average": 348683.30057255627,
+      "m2": 2961.861758790367,
+      "valid": 514814,
+      "validM2": 492287,
+      "located": 491515
+    }
+  },
+  {
+    "query": {
+      "period": "last12",
+      "type": "residencial",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 18188,
+      "total": 11340553029.35,
+      "average": 623518.4203513305,
+      "m2": 5153.414858905199,
+      "valid": 18188,
+      "validM2": 18188,
+      "located": 16960
+    }
+  },
+  {
+    "query": {
+      "period": "2024",
+      "type": "casas",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 2594,
+      "total": 1621681075.31,
+      "average": 625166.181692367,
+      "m2": 3391.833941351177,
+      "valid": 2594,
+      "validM2": 2594,
+      "located": 2458
+    }
+  },
+  {
+    "query": {
+      "period": "last12",
+      "type": "residencial",
+      "bairro": "all",
+      "q": "AFONSO XIII"
+    },
+    "expected": {
+      "count": 6,
+      "total": 3532000.0,
+      "average": 588666.6666666666,
+      "m2": 4407.264603185259,
+      "valid": 6,
+      "validM2": 6,
+      "located": 6
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "outros",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 10,
+      "total": 4101651.84,
+      "average": 410165.184,
+      "m2": 2903.6388242992552,
+      "valid": 10,
+      "validM2": 10,
+      "located": 9
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "residencial",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 354420,
+      "total": 132448810097.72,
+      "average": 373707.9101448572,
+      "m2": 3050.703800799361,
+      "valid": 354418,
+      "validM2": 354388,
+      "located": 341325
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "casas",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 60395,
+      "total": 21800697825.84,
+      "average": 360974.5641262377,
+      "m2": 2254.4516379803026,
+      "valid": 60394,
+      "validM2": 60373,
+      "located": 58153
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "salas",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 28716,
+      "total": 6479764411.45,
+      "average": 225649.96557494078,
+      "m2": 2572.0877905424827,
+      "valid": 28716,
+      "validM2": 28712,
+      "located": 28465
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "comercio",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 23867,
+      "total": 12372188513.63,
+      "average": 518402.2673942009,
+      "m2": 4126.0949052138485,
+      "valid": 23866,
+      "validM2": 23856,
+      "located": 23163
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "lotes",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 22462,
+      "total": 5555352851.45,
+      "average": 247322.27101104087,
+      "m2": null,
+      "valid": 22462,
+      "validM2": 0,
+      "located": 15781
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "garagens",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 24949,
+      "total": 846129349.03,
+      "average": 33915.71865600449,
+      "m2": 2747.084786880077,
+      "valid": 24948,
+      "validM2": 24948,
+      "located": 24619
+    }
+  },
+  {
+    "query": {
+      "period": "all",
+      "type": "outros",
+      "bairro": "all",
+      "q": ""
+    },
+    "expected": {
+      "count": 10,
+      "total": 4101651.84,
+      "average": 410165.184,
+      "m2": 2903.6388242992552,
+      "valid": 10,
+      "validM2": 10,
+      "located": 9
+    }
+  },
+  {
+    "query": {
+      "period": "2025",
+      "type": "all",
+      "bairro": "46",
+      "q": ""
+    },
+    "expected": {
+      "count": 1025,
+      "total": 677708581.19,
+      "average": 661179.1036,
+      "m2": 4525.474811826443,
+      "valid": 1025,
+      "validM2": 1002,
+      "located": 976
+    }
+  }
+]
