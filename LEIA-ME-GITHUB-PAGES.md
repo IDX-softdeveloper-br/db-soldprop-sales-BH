@@ -1,24 +1,5 @@
 # Valor Imóveis BH — versão pronta para GitHub Pages
 
-O arquivo **index.html está na raiz deste pacote**. Esta é uma aplicação estática, com HTML, CSS, JavaScript e os dados já preparados. Não depende do servidor anterior, de Cloudflare Workers, D1, Node.js ou banco de dados online para atender visitantes.
-
-## Publicar
-
-1. Extraia **todo o ZIP** no notebook.
-2. Envie **o conteúdo extraído** para a raiz de um repositório no GitHub: `index.html`, `assets/`, `vendor/`, `dados/`, `.nojekyll` e os demais arquivos. Não envie apenas o ZIP e não envie apenas o HTML.
-3. No repositório, abra **Settings → Pages → Build and deployment**.
-4. Em **Source**, escolha **Deploy from a branch**. Selecione a branch **main**, pasta **/(root)**, e salve.
-5. Aguarde a publicação e use o endereço informado pelo GitHub. Os caminhos relativos funcionam tanto em um domínio próprio quanto em `https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/`.
-
-**Se já publicou a versão anterior:** substitua a pasta `dados/` inteira por esta nova pasta. Apenas copiar os arquivos novos por cima mantém os antigos no repositório. Atualize também `assets/`, `tools/` e os demais arquivos do pacote, pois o carregador foi adaptado para os arquivos anuais.
-
-Não é necessário um comando de build no GitHub. `.nojekyll` mantém os arquivos estáticos como estão. Não é necessário criar `CNAME`; adicione um domínio próprio depois, somente se você o possuir.
-
-### Enviar com Git no Linux Mint
-
-Você pode enviar os arquivos extraídos pelo Git ou pela interface do GitHub. Para usar Git no Linux Mint, siga o exemplo abaixo. Crie primeiro um repositório vazio no GitHub. Abra um terminal **na pasta que contém index.html** e execute, substituindo o usuário e o nome do repositório:
-
-```sh
 git init
 git add .
 git commit -m "Publica consulta de imóveis em BH"
